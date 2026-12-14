@@ -3,7 +3,8 @@ const addBtn = document.getElementById("add-btn");
 const list = document.getElementById("task-list");
 const count = document.getElementById("count");
 
-let tasks = JSON.parse(localStorage.getItem("todos")) || [];
+// Load using the same key that save() writes to
+let todos = JSON.parse(localStorage.getItem("todos")) || [];
 
 function save() {
   localStorage.setItem("tasks", JSON.stringify(tasks));
@@ -37,7 +38,7 @@ function render() {
   count.textContent = tasks.length;
 }
 
-function addTask() {
+function addTask(){
   tasks.push({ title: input.value, done: false });
   save();
   render();
