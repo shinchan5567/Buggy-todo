@@ -1,0 +1,14 @@
+1. Pressing Enter does not add a task
+Type a task and press Enter. Expected: it is added. Actual: nothing happens.
+
+2. Empty tasks can be added
+Click Add with an empty box (or only spaces). Expected: nothing is added.
+
+3. Delete removes more than one task
+Add three tasks and delete the first. Expected: only that one goes.
+
+4. "Tasks left" counts completed tasks
+Mark a task as done. Expected: the number goes down.
+
+5. Tasks disappear after refresh
+Add a task and reload the page. Expected: it is still there.
