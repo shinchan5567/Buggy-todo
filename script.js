@@ -4,7 +4,7 @@ const list = document.getElementById("task-list");
 const count = document.getElementById("count");
 
 // Load using the same key that save() writes to
-let todos = JSON.parse(localStorage.getItem("todos")) || [];
+let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
 function save() {
   localStorage.setItem("tasks", JSON.stringify(tasks));
